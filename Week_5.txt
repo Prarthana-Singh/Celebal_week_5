@@ -1,0 +1,13 @@
+Simple Linear Regression, 
+Multiple Linear Regression, 
+Polynomial Regression, 
+Ridge Regression, 
+Lasso Regression, 
+ElasticNet Regression
+
+Logistic Regression, 
+Naive Bayes, 
+k-Nearest Neighbors, 
+Decision Trees, 
+Random Forest, 
+Support Vector Machines
